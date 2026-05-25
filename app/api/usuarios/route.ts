@@ -3,7 +3,9 @@ import { NextResponse } from 'next/server';
 
 let usuarios = [
   { id: 1, nome: 'João Silva', email: 'joao@exemplo.com' },
-  { id: 2, nome: 'Maria Souza', email: 'maria@exemplo.com' }
+  { id: 2, nome: 'Maria Souza', email: 'maria@exemplo.com' },
+  { id: 3, nome: 'Maria Luiza', email: 'maria@exemplo.com' }
+
 ];
 
 // Endpoint GET: Retorna a lista de usuários
