@@ -8,6 +8,10 @@ let usuarios = [
 
 ];
 
+
+
+
+
 // Endpoint GET: Retorna a lista de usuários
 export async function GET() {
   return NextResponse.json(usuarios);
